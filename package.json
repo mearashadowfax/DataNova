@@ -26,7 +26,7 @@
     "@astrojs/markdoc": "^2.1.5",
     "@astrojs/react": "7.1.9",
     "@astrojs/svelte": "^9.1.6",
-    "@astrojs/vercel": "11.0.22",
+    "@astrojs/vercel": "12.0.0",
     "@keystatic/astro": "^6.0.0",
     "@keystatic/core": "^0.6.10",
     "@libsql/client": "^0.18.0",
