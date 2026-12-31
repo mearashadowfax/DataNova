@@ -19,19 +19,19 @@ importers:
         version: 0.9.12(@emnapi/runtime@1.11.3)(prettier-plugin-astro@1.1.2(prettier@3.10.3))(prettier@3.10.3)(typescript@6.0.3)
       '@astrojs/markdoc':
         specifier: ^2.1.7
-        version: 2.1.7(@types/react@19.3.4)(astro@7.5.3(@types/node@26.6.12)(@typescript-eslint/types@8.58.0)(@vercel/functions@3.12.1(ws@8.23.1))(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.13)(yaml@2.9.1))(react@19.3.1)
+        version: 2.1.7(@types/react@19.3.4)(astro@7.5.3(@types/node@26.6.12)(@typescript-eslint/types@8.58.0)(@vercel/functions@3.12.1(ws@8.23.4))(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.13)(yaml@2.9.1))(react@19.3.1)
       '@astrojs/react':
         specifier: 7.1.11
-        version: 7.1.11(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(astro@7.5.3(@types/node@26.6.12)(@typescript-eslint/types@8.58.0)(@vercel/functions@3.12.1(ws@8.23.1))(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.13)(yaml@2.9.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite@8.4.2(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.13)(yaml@2.9.1))
+        version: 7.1.11(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(astro@7.5.3(@types/node@26.6.12)(@typescript-eslint/types@8.58.0)(@vercel/functions@3.12.1(ws@8.23.4))(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.13)(yaml@2.9.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite@8.4.2(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.13)(yaml@2.9.1))
       '@astrojs/svelte':
         specifier: ^9.1.7
-        version: 9.1.7(@types/node@26.6.12)(astro@7.5.3(@types/node@26.6.12)(@typescript-eslint/types@8.58.0)(@vercel/functions@3.12.1(ws@8.23.1))(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.13)(yaml@2.9.1))(esbuild@0.28.2)(jiti@2.7.0)(svelte@5.63.0(@typescript-eslint/types@8.58.0))(tsx@4.23.13)(typescript@6.0.3)(yaml@2.9.1)
+        version: 9.1.7(@types/node@26.6.12)(astro@7.5.3(@types/node@26.6.12)(@typescript-eslint/types@8.58.0)(@vercel/functions@3.12.1(ws@8.23.4))(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.13)(yaml@2.9.1))(esbuild@0.28.2)(jiti@2.7.0)(svelte@5.63.0(@typescript-eslint/types@8.58.0))(tsx@4.23.13)(typescript@6.0.3)(yaml@2.9.1)
       '@astrojs/vercel':
         specifier: 12.0.3
-        version: 12.0.3(astro@7.5.3(@types/node@26.6.12)(@typescript-eslint/types@8.58.0)(@vercel/functions@3.12.1(ws@8.23.1))(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.13)(yaml@2.9.1))(react@19.3.1)(rollup@4.62.2)(svelte@5.63.0(@typescript-eslint/types@8.58.0))(ws@8.23.1)
+        version: 12.0.3(astro@7.5.3(@types/node@26.6.12)(@typescript-eslint/types@8.58.0)(@vercel/functions@3.12.1(ws@8.23.4))(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.13)(yaml@2.9.1))(react@19.3.1)(rollup@4.62.2)(svelte@5.63.0(@typescript-eslint/types@8.58.0))(ws@8.23.4)
       '@keystatic/astro':
         specifier: ^6.0.0
-        version: 6.0.0(@keystatic/core@0.6.10(@keystar/ui@0.10.1(react-aria@3.50.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react-stately@3.48.0(react@19.3.1))(react@19.3.1))(react-aria@3.50.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react-stately@3.48.0(react@19.3.1))(react@19.3.1))(astro@7.5.3(@types/node@26.6.12)(@typescript-eslint/types@8.58.0)(@vercel/functions@3.12.1(ws@8.23.1))(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.13)(yaml@2.9.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        version: 6.0.0(@keystatic/core@0.6.10(@keystar/ui@0.10.1(react-aria@3.50.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react-stately@3.48.0(react@19.3.1))(react@19.3.1))(react-aria@3.50.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react-stately@3.48.0(react@19.3.1))(react@19.3.1))(astro@7.5.3(@types/node@26.6.12)(@typescript-eslint/types@8.58.0)(@vercel/functions@3.12.1(ws@8.23.4))(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.13)(yaml@2.9.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@keystatic/core':
         specifier: ^0.6.10
         version: 0.6.10(@keystar/ui@0.10.1(react-aria@3.50.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react-stately@3.48.0(react@19.3.1))(react@19.3.1))(react-aria@3.50.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react-stately@3.48.0(react@19.3.1))(react@19.3.1)
@@ -49,7 +49,7 @@ importers:
         version: 19.3.0(@types/react@19.3.4)
       astro:
         specifier: ^7.5.3
-        version: 7.5.3(@types/node@26.6.12)(@typescript-eslint/types@8.58.0)(@vercel/functions@3.12.1(ws@8.23.1))(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.13)(yaml@2.9.1)
+        version: 7.5.3(@types/node@26.6.12)(@typescript-eslint/types@8.58.0)(@vercel/functions@3.12.1(ws@8.23.4))(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.13)(yaml@2.9.1)
       astro-font:
         specifier: ^1.2.0
         version: 1.2.0
@@ -58,7 +58,7 @@ importers:
         version: 1.2.0
       astro-seo-schema:
         specifier: ^7.0.4
-        version: 7.0.4(astro@7.5.3(@types/node@26.6.12)(@typescript-eslint/types@8.58.0)(@vercel/functions@3.12.1(ws@8.23.1))(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.13)(yaml@2.9.1))(schema-dts@1.1.5)
+        version: 7.0.4(astro@7.5.3(@types/node@26.6.12)(@typescript-eslint/types@8.58.0)(@vercel/functions@3.12.1(ws@8.23.4))(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.13)(yaml@2.9.1))(schema-dts@1.1.5)
       drizzle-orm:
         specifier: ^0.45.4
         version: 0.45.4(@libsql/client@0.18.0)
@@ -4129,8 +4129,8 @@ packages:
     resolution: {integrity: sha512-42AtmgqjV+X1VpdOfyTGOYRi0/zsoLqtXQckTmqTeybT+BDIbM/Guxo7x3pE2vtpr1ok6xRqM9OpBe+Jyoqyww==}
     engines: {node: '>=18'}
 
-  ws@8.23.1:
-    resolution: {integrity: sha512-1rzWDSN0NOi3tpwgHsQExjWRoKUGtjCkJ2gZRaaRtzhYLboMytOI9pj9PU7yCgY37auqdd4OyLofZDbkeuZmPA==}
+  ws@8.23.4:
+    resolution: {integrity: sha512-fCvBW950sCPQdxt9hnxMvBNfEuoVX+yoX47AfFV1lrNkH2UVa51ek9M44MbNYqJ8yL6akB3JNdzSYGjeDv3DMw==}
     engines: {node: '>=10.0.0'}
     peerDependencies:
       bufferutil: ^4.0.1
@@ -4398,12 +4398,12 @@ snapshots:
       - '@emnapi/runtime'
       - typescript
 
-  '@astrojs/markdoc@2.1.7(@types/react@19.3.4)(astro@7.5.3(@types/node@26.6.12)(@typescript-eslint/types@8.58.0)(@vercel/functions@3.12.1(ws@8.23.1))(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.13)(yaml@2.9.1))(react@19.3.1)':
+  '@astrojs/markdoc@2.1.7(@types/react@19.3.4)(astro@7.5.3(@types/node@26.6.12)(@typescript-eslint/types@8.58.0)(@vercel/functions@3.12.1(ws@8.23.4))(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.13)(yaml@2.9.1))(react@19.3.1)':
     dependencies:
       '@astrojs/internal-helpers': 0.14.0
       '@astrojs/prism': 4.1.2
       '@markdoc/markdoc': 0.7.0(@types/react@19.3.4)(react@19.3.1)
-      astro: 7.5.3(@types/node@26.6.12)(@typescript-eslint/types@8.58.0)(@vercel/functions@3.12.1(ws@8.23.1))(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.13)(yaml@2.9.1)
+      astro: 7.5.3(@types/node@26.6.12)(@typescript-eslint/types@8.58.0)(@vercel/functions@3.12.1(ws@8.23.4))(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.13)(yaml@2.9.1)
       github-slugger: 2.0.0
       htmlparser2: 12.0.0
       rolldown: 1.4.0
@@ -4439,14 +4439,14 @@ snapshots:
       - oxc-transform-react
       - vite
 
-  '@astrojs/react@7.1.11(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(astro@7.5.3(@types/node@26.6.12)(@typescript-eslint/types@8.58.0)(@vercel/functions@3.12.1(ws@8.23.1))(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.13)(yaml@2.9.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite@8.4.2(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.13)(yaml@2.9.1))':
+  '@astrojs/react@7.1.11(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(astro@7.5.3(@types/node@26.6.12)(@typescript-eslint/types@8.58.0)(@vercel/functions@3.12.1(ws@8.23.4))(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.13)(yaml@2.9.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite@8.4.2(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.13)(yaml@2.9.1))':
     dependencies:
       '@astrojs/internal-helpers': 0.14.1
       '@astrojs/react-renderer': 0.1.6(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite@8.4.2(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.13)(yaml@2.9.1))
       '@types/react': 19.3.4
       '@types/react-dom': 19.3.0(@types/react@19.3.4)
       '@vitejs/plugin-react': 6.3.1(vite@8.4.2(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.13)(yaml@2.9.1))
-      astro: 7.5.3(@types/node@26.6.12)(@typescript-eslint/types@8.58.0)(@vercel/functions@3.12.1(ws@8.23.1))(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.13)(yaml@2.9.1)
+      astro: 7.5.3(@types/node@26.6.12)(@typescript-eslint/types@8.58.0)(@vercel/functions@3.12.1(ws@8.23.4))(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.13)(yaml@2.9.1)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
     transitivePeerDependencies:
@@ -4467,12 +4467,12 @@ snapshots:
     transitivePeerDependencies:
       - vite
 
-  '@astrojs/svelte@9.1.7(@types/node@26.6.12)(astro@7.5.3(@types/node@26.6.12)(@typescript-eslint/types@8.58.0)(@vercel/functions@3.12.1(ws@8.23.1))(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.13)(yaml@2.9.1))(esbuild@0.28.2)(jiti@2.7.0)(svelte@5.63.0(@typescript-eslint/types@8.58.0))(tsx@4.23.13)(typescript@6.0.3)(yaml@2.9.1)':
+  '@astrojs/svelte@9.1.7(@types/node@26.6.12)(astro@7.5.3(@types/node@26.6.12)(@typescript-eslint/types@8.58.0)(@vercel/functions@3.12.1(ws@8.23.4))(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.13)(yaml@2.9.1))(esbuild@0.28.2)(jiti@2.7.0)(svelte@5.63.0(@typescript-eslint/types@8.58.0))(tsx@4.23.13)(typescript@6.0.3)(yaml@2.9.1)':
     dependencies:
       '@astrojs/internal-helpers': 0.14.0
       '@astrojs/svelte-renderer': 0.1.3(svelte@5.63.0(@typescript-eslint/types@8.58.0))(vite@8.4.1(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.13)(yaml@2.9.1))
       '@sveltejs/vite-plugin-svelte': 7.3.3(svelte@5.63.0(@typescript-eslint/types@8.58.0))(vite@8.4.1(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.13)(yaml@2.9.1))
-      astro: 7.5.3(@types/node@26.6.12)(@typescript-eslint/types@8.58.0)(@vercel/functions@3.12.1(ws@8.23.1))(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.13)(yaml@2.9.1)
+      astro: 7.5.3(@types/node@26.6.12)(@typescript-eslint/types@8.58.0)(@vercel/functions@3.12.1(ws@8.23.4))(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.13)(yaml@2.9.1)
       svelte: 5.63.0(@typescript-eslint/types@8.58.0)
       svelte2tsx: 0.7.65(svelte@5.63.0(@typescript-eslint/types@8.58.0))(typescript@6.0.3)
       typescript: 6.0.3
@@ -4498,14 +4498,14 @@ snapshots:
       is-docker: 4.0.0
       package-manager-detector: 1.10.0
 
-  '@astrojs/vercel@12.0.3(astro@7.5.3(@types/node@26.6.12)(@typescript-eslint/types@8.58.0)(@vercel/functions@3.12.1(ws@8.23.1))(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.13)(yaml@2.9.1))(react@19.3.1)(rollup@4.62.2)(svelte@5.63.0(@typescript-eslint/types@8.58.0))(ws@8.23.1)':
+  '@astrojs/vercel@12.0.3(astro@7.5.3(@types/node@26.6.12)(@typescript-eslint/types@8.58.0)(@vercel/functions@3.12.1(ws@8.23.4))(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.13)(yaml@2.9.1))(react@19.3.1)(rollup@4.62.2)(svelte@5.63.0(@typescript-eslint/types@8.58.0))(ws@8.23.4)':
     dependencies:
       '@astrojs/internal-helpers': 0.14.1
       '@vercel/analytics': 2.0.1(react@19.3.1)(svelte@5.63.0(@typescript-eslint/types@8.58.0))
-      '@vercel/functions': 4.0.5(ws@8.23.1)
+      '@vercel/functions': 4.0.5(ws@8.23.4)
       '@vercel/nft': 1.11.23(rollup@4.62.2)
       '@vercel/routing-utils': 6.6.4
-      astro: 7.5.3(@types/node@26.6.12)(@typescript-eslint/types@8.58.0)(@vercel/functions@3.12.1(ws@8.23.1))(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.13)(yaml@2.9.1)
+      astro: 7.5.3(@types/node@26.6.12)(@typescript-eslint/types@8.58.0)(@vercel/functions@3.12.1(ws@8.23.4))(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.13)(yaml@2.9.1)
       rolldown: 1.5.1
       tinyglobby: 0.2.17
     transitivePeerDependencies:
@@ -5073,12 +5073,12 @@ snapshots:
       react-dom: 19.3.1(react@19.3.1)
       react-stately: 3.48.0(react@19.3.1)
 
-  '@keystatic/astro@6.0.0(@keystatic/core@0.6.10(@keystar/ui@0.10.1(react-aria@3.50.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react-stately@3.48.0(react@19.3.1))(react@19.3.1))(react-aria@3.50.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react-stately@3.48.0(react@19.3.1))(react@19.3.1))(astro@7.5.3(@types/node@26.6.12)(@typescript-eslint/types@8.58.0)(@vercel/functions@3.12.1(ws@8.23.1))(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.13)(yaml@2.9.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@keystatic/astro@6.0.0(@keystatic/core@0.6.10(@keystar/ui@0.10.1(react-aria@3.50.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react-stately@3.48.0(react@19.3.1))(react@19.3.1))(react-aria@3.50.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react-stately@3.48.0(react@19.3.1))(react@19.3.1))(astro@7.5.3(@types/node@26.6.12)(@typescript-eslint/types@8.58.0)(@vercel/functions@3.12.1(ws@8.23.4))(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.13)(yaml@2.9.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@babel/runtime': 7.29.7
       '@keystatic/core': 0.6.10(@keystar/ui@0.10.1(react-aria@3.50.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react-stately@3.48.0(react@19.3.1))(react@19.3.1))(react-aria@3.50.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react-stately@3.48.0(react@19.3.1))(react@19.3.1)
       '@types/react': 19.3.4
-      astro: 7.5.3(@types/node@26.6.12)(@typescript-eslint/types@8.58.0)(@vercel/functions@3.12.1(ws@8.23.1))(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.13)(yaml@2.9.1)
+      astro: 7.5.3(@types/node@26.6.12)(@typescript-eslint/types@8.58.0)(@vercel/functions@3.12.1(ws@8.23.4))(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.13)(yaml@2.9.1)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
@@ -5183,7 +5183,7 @@ snapshots:
   '@libsql/isomorphic-ws@0.1.5':
     dependencies:
       '@types/ws': 8.18.1
-      ws: 8.23.1
+      ws: 8.23.4
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
@@ -5817,18 +5817,18 @@ snapshots:
     dependencies:
       execa: 5.1.1
 
-  '@vercel/functions@3.12.1(ws@8.23.1)':
+  '@vercel/functions@3.12.1(ws@8.23.4)':
     dependencies:
       '@vercel/oidc': 5.0.1
     optionalDependencies:
-      ws: 8.23.1
+      ws: 8.23.4
     optional: true
 
-  '@vercel/functions@4.0.5(ws@8.23.1)':
+  '@vercel/functions@4.0.5(ws@8.23.4)':
     dependencies:
       '@vercel/oidc': 6.0.5
     optionalDependencies:
-      ws: 8.23.1
+      ws: 8.23.4
 
   '@vercel/nft@1.11.23(rollup@4.62.2)':
     dependencies:
@@ -6014,14 +6014,14 @@ snapshots:
 
   astro-font@1.2.0: {}
 
-  astro-seo-schema@7.0.4(astro@7.5.3(@types/node@26.6.12)(@typescript-eslint/types@8.58.0)(@vercel/functions@3.12.1(ws@8.23.1))(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.13)(yaml@2.9.1))(schema-dts@1.1.5):
+  astro-seo-schema@7.0.4(astro@7.5.3(@types/node@26.6.12)(@typescript-eslint/types@8.58.0)(@vercel/functions@3.12.1(ws@8.23.4))(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.13)(yaml@2.9.1))(schema-dts@1.1.5):
     dependencies:
-      astro: 7.5.3(@types/node@26.6.12)(@typescript-eslint/types@8.58.0)(@vercel/functions@3.12.1(ws@8.23.1))(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.13)(yaml@2.9.1)
+      astro: 7.5.3(@types/node@26.6.12)(@typescript-eslint/types@8.58.0)(@vercel/functions@3.12.1(ws@8.23.4))(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.13)(yaml@2.9.1)
       schema-dts: 1.1.5
 
   astro-seo@1.2.0: {}
 
-  astro@7.5.3(@types/node@26.6.12)(@typescript-eslint/types@8.58.0)(@vercel/functions@3.12.1(ws@8.23.1))(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.13)(yaml@2.9.1):
+  astro@7.5.3(@types/node@26.6.12)(@typescript-eslint/types@8.58.0)(@vercel/functions@3.12.1(ws@8.23.4))(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.13)(yaml@2.9.1):
     dependencies:
       '@astrojs/compiler-rs': 0.6.0(@typescript-eslint/types@8.58.0)
       '@astrojs/internal-helpers': 0.14.1
@@ -6069,7 +6069,7 @@ snapshots:
       tinyps: 0.5.2
       ultrahtml: 1.7.0
       unifont: 1.1.0
-      unstorage: 1.17.6(@vercel/functions@3.12.1(ws@8.23.1))(idb-keyval@6.3.0)
+      unstorage: 1.17.6(@vercel/functions@3.12.1(ws@8.23.4))(idb-keyval@6.3.0)
       verkit: 0.5.0
       vite: 8.4.2(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.13)(yaml@2.9.1)
       vitefu: 1.1.4(vite@8.4.2(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.13)(yaml@2.9.1))
@@ -7790,7 +7790,7 @@ snapshots:
       unist-util-is: 6.0.1
       unist-util-visit-parents: 6.0.2
 
-  unstorage@1.17.6(@vercel/functions@3.12.1(ws@8.23.1))(idb-keyval@6.3.0):
+  unstorage@1.17.6(@vercel/functions@3.12.1(ws@8.23.4))(idb-keyval@6.3.0):
     dependencies:
       anymatch: 3.1.3
       chokidar: 5.0.0
@@ -7801,7 +7801,7 @@ snapshots:
       ofetch: 1.5.1
       ufo: 1.6.4
     optionalDependencies:
-      '@vercel/functions': 3.12.1(ws@8.23.1)
+      '@vercel/functions': 3.12.1(ws@8.23.4)
       idb-keyval: 6.3.0
 
   uri-js@4.4.1:
@@ -8027,7 +8027,7 @@ snapshots:
       string-width: 7.2.0
       strip-ansi: 7.2.0
 
-  ws@8.23.1: {}
+  ws@8.23.4: {}
 
   xdg-app-paths@5.1.0:
     dependencies:
